@@ -1,64 +1,57 @@
 <div align="center">
 
-# 👋 Hi, I'm Shivnarayan Chaurasiya
+# Hey 👋 I'm Shivnarayan Chaurasiya
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Software+Developer;Java+%7C+Python+Developer;Full+Stack+Developer;DSA+Enthusiast;Open+Source+Learner;Always+Learning+New+Things" />
+### 🚀 Software Developer | Java Enthusiast | Full Stack Learner
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Projects...;Learning+DSA+Everyday...;Java+%7C+Spring+Boot+%7C+Python;Future+Software+Engineer" />
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 💫 About Me
 
-🎓 B.Tech CSE Student
+```java
+class Shivnarayan {
 
-💻 Passionate about Software Development
+    String education = "B.Tech CSE";
+    String college = "AKGEC";
+    String location = "India";
 
-🌱 Currently Learning
+    String[] skills = {
+        "Java",
+        "Python",
+        "SQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
+    };
 
-- Java
-- Data Structures & Algorithms
-- Spring Boot
-- SQL
-- Full Stack Development
+    String currentlyLearning =
+        "Spring Boot • Full Stack Development • DSA";
 
-🎯 Goal
+    String goal =
+        "Software Engineer @ Product Based Company";
 
-> Become a Software Engineer at a Top Product-Based Company.
+}
+```
 
 ---
 
-# 🛠 Tech Stack
+# ⚙️ Tech Stack
 
-### Languages
+<p align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,html,css,javascript"/>
-</p>
+<img src="https://skillicons.dev/icons?i=java,spring,python,mysql,html,css,javascript,git,github,vscode"/>
 
-### Frameworks & Libraries
-
-<p>
-<img src="https://skillicons.dev/icons?i=streamlit,spring"/>
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea"/>
 </p>
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
 
@@ -68,10 +61,6 @@
 
 </p>
 
----
-
-# 📈 Most Used Languages
-
 <p align="center">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
@@ -80,47 +69,32 @@
 
 ---
 
-# 🏆 GitHub Trophies
+# 🚀 Featured Projects
 
-<p align="center">
+### 💰 Expense Tracker
+Track, edit, analyze and manage your daily expenses using Python & Streamlit.
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&column=4&margin-w=15"/>
+### 🎵 Spotify Clone
+Responsive music player inspired by Spotify.
 
-</p>
-
----
-
-# 🔥 Featured Projects
-
-| Project | Description |
-|----------|-------------|
-| 💰 Expense Tracker | Expense management system using Python & Streamlit |
-| 🎵 Spotify Clone | Responsive music player using HTML, CSS & JavaScript |
-| 🌐 Portfolio Website | Personal developer portfolio |
-| ☁ Weather Dashboard | Weather analysis using Python |
-| 💻 Java DSA | LeetCode & DSA practice solutions |
+### 🌐 Portfolio Website
+Personal portfolio showcasing projects and skills.
 
 ---
 
 # 📚 Currently Learning
 
-```text
-██████████████████░░░░░░  Java        90%
-
-████████████████░░░░░░░░  DSA         80%
-
-██████████████░░░░░░░░░░  SpringBoot  65%
-
-████████████░░░░░░░░░░░░  SQL         70%
-
-███████████░░░░░░░░░░░░░ Full Stack   60%
-```
+- ✅ Java
+- ✅ Data Structures & Algorithms
+- ✅ Spring Boot
+- ✅ SQL
+- ✅ Full Stack Development
 
 ---
 
-# 🌐 Connect With Me
+# 🌎 Let's Connect
 
-<p>
+<p align="center">
 
 <a href="https://github.com/YOUR_USERNAME">
 <img src="https://skillicons.dev/icons?i=github"/>
@@ -138,16 +112,8 @@
 
 ---
 
-# 💡 Quote
-
-> "Success doesn't come from what you do occasionally, it comes from what you do consistently."
-
----
-
 <div align="center">
 
-### ⭐ Thanks for Visiting My Profile ⭐
-
-**If you like my work, consider giving a ⭐ to my repositories.**
+## ⭐ Code • Learn • Build • Repeat ⭐
 
 </div>

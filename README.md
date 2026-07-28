@@ -10,36 +10,19 @@
 
 </div>
 
----
 
-# 💫 About Me
+## 💫 About Me
 
-```java
-class Shivnarayan {
+Hi, I'm **Shivnarayan Chaurasiya**, a **B.Tech Computer Science** student passionate about building real-world software solutions.
 
-    String education = "B.Tech CSE";
-    String college = "AKGEC";
-    String location = "India";
+* 💻 Currently focused on **Java, DSA, Spring Boot, and Full Stack Development**
+* 🚀 I enjoy turning ideas into practical applications through coding.
+* 📚 Continuously learning new technologies and improving my problem-solving skills.
+* 🎯 My goal is to become a **Software Engineer** at a leading product-based company.
+* 🌱 Always exploring new tools, frameworks, and best development practices.
 
-    String[] skills = {
-        "Java",
-        "Python",
-        "SQL",
-        "HTML",
-        "CSS",
-        "JavaScript"
-    };
+> **"Keep Learning. Keep Building. Keep Growing."**
 
-    String currentlyLearning =
-        "Spring Boot • Full Stack Development • DSA";
-
-    String goal =
-        "Software Engineer @ Product Based Company";
-
-}
-```
-
----
 
 # ⚙️ Tech Stack
 

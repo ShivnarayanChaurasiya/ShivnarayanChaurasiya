@@ -56,6 +56,7 @@ Hi, I'm **Shivnarayan Chaurasiya**, a **B.Tech Computer Science** student passio
 
 ### 💰 Expense Tracker
 Track, edit, analyze and manage your daily expenses using Python & Streamlit.
+<a href="http://localhost:8501/" >
 
 ### 🎵 Spotify Clone
 Responsive music player inspired by Spotify.
